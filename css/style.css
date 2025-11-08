@@ -145,35 +145,32 @@ section {
 
 .home-img img {
     width: 400px;
-    /* make sure width and height are equal */
     height: 400px;
-    /* same value for both */
     object-fit: cover;
-    /* ensures image fills the circle without stretching */
     border-radius: 50%;
     margin-right: -80px;
     margin-top: 50px;
-    animation: float 3s ease-in-out infinite;
     box-shadow: 0 0 25px var(--main-color);
     transition: 0.5s ease-in-out;
+    opacity: 0;
+    transform: translateY(30px) scale(0.95);
+    transition: all 1s ease-out;
 }
 
-.home-img img:hover {
-    box-shadow: 0 0 25px var(--main-color) 0 0 50px var(--main-color) 0 0 100px var(--main-color);
+.home-img img.visible {
+    opacity: 1;
+    transform: translateY(10px) scale(1);
+    animation: float 3s ease-in-out infinite;
 }
 
 @keyframes float {
-
-    0%,
-    100% {
-        transform: translateY(0);
+    0%, 100% {
+        transform: translateY(0) scale(1);
     }
-
     50% {
-        transform: translateY(-20px);
+        transform: translateY(-20px) scale(1);
     }
 }
-
 /* Social Icons */
 .social-icons a {
     margin-top: 5px;
