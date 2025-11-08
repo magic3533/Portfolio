@@ -1,0 +1,508 @@
+/* ==================== ENHANCED ANIMATIONS FOR ALL DEVICES ==================== */
+
+/* Ensure animations work on mobile/tablet */
+* {
+    -webkit-tap-highlight-color: transparent;
+}
+
+/* About Section Animations - Mobile Optimized */
+.about-img img,
+.about-content h2,
+.about-content p {
+    opacity: 0;
+    transform: translateY(50px);
+    transition: all 0.8s ease-out;
+}
+
+.about-img img.visible {
+    opacity: 1;
+    transform: translateY(0);
+    animation: fadeInUp 0.8s ease-out forwards;
+}
+
+.about-content h2.visible {
+    opacity: 1;
+    transform: translateY(0);
+    animation: fadeInUp 0.8s ease-out 0.2s forwards;
+}
+
+.about-content p.visible {
+    opacity: 1;
+    transform: translateY(0);
+    animation: fadeInUp 0.8s ease-out 0.4s forwards;
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(50px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Service Box Animations - Enhanced for Mobile */
+.service-box {
+    background-color: var(--main-color);
+    padding: 3rem;
+    border-radius: 2rem;
+    text-align: center;
+    box-shadow: 0 0 25px var(--main-color);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 600px;
+    cursor: pointer;
+    border: 5px solid transparent;
+    opacity: 0;
+    transform: translateX(-150px) scale(0.8);
+    transition: all 0.6s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+}
+
+.service-box.show {
+    opacity: 1;
+    transform: translateX(0) scale(1);
+    animation: bounceInLeft 0.8s cubic-bezier(0.68, -0.55, 0.265, 1.55) forwards;
+}
+
+@keyframes bounceInLeft {
+    0% {
+        opacity: 0;
+        transform: translateX(-150px) scale(0.8);
+    }
+    60% {
+        opacity: 1;
+        transform: translateX(20px) scale(1.05);
+    }
+    100% {
+        opacity: 1;
+        transform: translateX(0) scale(1);
+    }
+}
+
+.service-box:hover {
+    transform: scale(1.05) translateY(-10px);
+    border: 5px solid var(--main-color);
+    color: var(--main-color);
+    background: var(--second-bg-color);
+}
+
+/* Project Cards Animation - Mobile Optimized */
+.project-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    text-align: center;
+    background-color: var(--bg-color);
+    border: 2px solid var(--main-color);
+    border-radius: 2rem;
+    gap: 1.2rem;
+    padding: 2rem 1.5rem;
+    overflow: hidden;
+    cursor: pointer;
+    box-shadow: 0 0 15px var(--main-color);
+    transition: all 0.5s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+    flex: 0 0 auto;
+    width: 280px;
+    opacity: 0;
+    transform: translateY(50px) scale(0.9);
+}
+
+.project-card.visible {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+    animation: projectFadeIn 0.6s ease-out forwards;
+}
+
+@keyframes projectFadeIn {
+    0% {
+        opacity: 0;
+        transform: translateY(50px) scale(0.9) rotateX(20deg);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0) scale(1) rotateX(0);
+    }
+}
+
+.project-card:hover {
+    transform: translateY(-15px) scale(1.03);
+    box-shadow: 0 0 30px var(--main-color), 0 0 60px var(--main-color);
+}
+
+/* Home Section Animations - Mobile Enhanced */
+.home-content h1,
+.home-content h3,
+.home-content p,
+.social-icons,
+.btn-group {
+    opacity: 0;
+    transform: translateX(-50px);
+    animation: slideInLeft 0.8s ease-out forwards;
+}
+
+.home-content h1 {
+    animation-delay: 0.2s;
+}
+
+.home-content h3 {
+    animation-delay: 0.4s;
+}
+
+.home-content p {
+    animation-delay: 0.6s;
+}
+
+.social-icons {
+    animation-delay: 0.8s;
+}
+
+.btn-group {
+    animation-delay: 1s;
+}
+
+@keyframes slideInLeft {
+    from {
+        opacity: 0;
+        transform: translateX(-50px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+/* Home Image Animation */
+.home-img img {
+    width: 400px;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 50%;
+    margin-right: -80px;
+    margin-top: 50px;
+    animation: float 3s ease-in-out infinite, fadeInScale 1s ease-out;
+    box-shadow: 0 0 25px var(--main-color);
+    transition: 0.5s ease-in-out;
+    opacity: 0;
+    transform: scale(0.5);
+    animation-delay: 0.3s;
+}
+
+@keyframes fadeInScale {
+    0% {
+        opacity: 0;
+        transform: scale(0.5) rotate(-10deg);
+    }
+    100% {
+        opacity: 1;
+        transform: scale(1) rotate(0);
+    }
+}
+
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-20px);
+    }
+}
+
+.home-img img:hover {
+    box-shadow: 0 0 25px var(--main-color), 0 0 50px var(--main-color), 0 0 100px var(--main-color);
+}
+
+/* Contact Form Animation */
+.contact form {
+    opacity: 0;
+    transform: translateY(50px);
+    animation: fadeInUp 0.8s ease-out 0.3s forwards;
+}
+
+/* Footer Animation */
+footer {
+    background: linear-gradient(135deg, var(--bg-color) 0%, var(--second-bg-color) 100%);
+    padding: 5rem 2rem 2rem;
+    position: relative;
+    overflow: hidden;
+}
+
+.footer-content {
+    opacity: 0;
+    transform: translateY(30px);
+    animation: fadeInUp 0.8s ease-out 0.2s forwards;
+}
+
+.footer-bottom {
+    opacity: 0;
+    transform: translateY(30px);
+    animation: fadeInUp 0.8s ease-out 0.4s forwards;
+}
+
+/* Social Icons Hover Animation - Enhanced */
+.social-icons a {
+    margin-top: 5px;
+    display: inline-flex;
+    gap: 2rem;
+    font-size: 3rem;
+    padding: 1rem;
+    background: transparent;
+    border: 2px solid var(--main-color);
+    border-radius: 50%;
+    color: var(--main-color);
+    transition: all 0.4s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+    margin-right: 65px;
+}
+
+.social-icons a:hover {
+    background: var(--main-color);
+    color: var(--text-color);
+    box-shadow: 0 0 25px var(--main-color);
+    transform: scale(1.2) translateY(-5px) rotate(360deg);
+}
+
+/* Footer Social Icons Animation */
+.socials li a {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 5rem;
+    height: 5rem;
+    background: transparent;
+    border: 2px solid var(--main-color);
+    border-radius: 50%;
+    font-size: 2rem;
+    color: var(--main-color);
+    transition: all 0.4s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+    position: relative;
+    overflow: hidden;
+}
+
+.socials li a::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 0;
+    height: 100%;
+    background: var(--main-color);
+    transition: 0.4s ease;
+    z-index: -1;
+}
+
+.socials li a:hover::before {
+    width: 100%;
+}
+
+.socials li a:hover {
+    color: var(--bg-color);
+    transform: scale(1.15) rotate(360deg);
+    box-shadow: 0 0 20px var(--main-color);
+}
+
+/* Button Animations */
+.btn {
+    display: inline-block;
+    padding: 1rem 3rem;
+    background-color: var(--main-color);
+    box-shadow: 0 0 25px var(--main-color);
+    border-radius: 11px;
+    font-size: 1.8rem;
+    color: black;
+    border: 2px solid transparent;
+    font-weight: 600;
+    transition: all 0.4s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+    position: relative;
+    overflow: hidden;
+}
+
+.btn::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 0;
+    height: 0;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.3);
+    transform: translate(-50%, -50%);
+    transition: width 0.6s, height 0.6s;
+}
+
+.btn:hover::before {
+    width: 300px;
+    height: 300px;
+}
+
+.btn:hover {
+    box-shadow: 0 0 25px var(--main-color), 0 0 50px var(--main-color);
+    transform: scale(1.05) translateY(-3px);
+}
+
+/* Navbar Animation on Load */
+.navbar a {
+    font-size: 1.8rem;
+    color: var(--text-color);
+    margin-left: 4rem;
+    font-weight: 500;
+    text-transform: uppercase;
+    transition: all 0.3s ease-in-out;
+    border-bottom: 3px solid transparent;
+    position: relative;
+}
+
+.navbar a::after {
+    content: '';
+    position: absolute;
+    bottom: -3px;
+    left: 50%;
+    width: 0;
+    height: 3px;
+    background: var(--main-color);
+    transition: all 0.3s ease;
+    transform: translateX(-50%);
+}
+
+.navbar a:hover::after {
+    width: 100%;
+}
+
+.navbar a:hover {
+    color: var(--main-color);
+}
+
+/* ==================== MOBILE SPECIFIC ANIMATIONS ==================== */
+
+@media (max-width: 991px) {
+    /* Mobile Menu Animation */
+    .navbar {
+        animation: slideInRight 0.4s ease-out;
+    }
+    
+    @keyframes slideInRight {
+        from {
+            right: -100%;
+            opacity: 0;
+        }
+        to {
+            right: 0;
+            opacity: 1;
+        }
+    }
+    
+    .navbar a {
+        opacity: 0;
+        transform: translateX(20px);
+        animation: slideInLinks 0.4s ease-out forwards;
+    }
+    
+    .navbar a:nth-child(1) { animation-delay: 0.1s; }
+    .navbar a:nth-child(2) { animation-delay: 0.2s; }
+    .navbar a:nth-child(3) { animation-delay: 0.3s; }
+    .navbar a:nth-child(4) { animation-delay: 0.4s; }
+    .navbar a:nth-child(5) { animation-delay: 0.5s; }
+    
+    @keyframes slideInLinks {
+        to {
+            opacity: 1;
+            transform: translateX(0);
+        }
+    }
+    
+    /* Adjust animations for mobile */
+    .home-img img {
+        width: 300px;
+        height: 300px;
+        margin-right: 0;
+    }
+    
+    .social-icons a {
+        margin-right: 0;
+    }
+    
+    .service-box {
+        height: auto;
+        min-height: 400px;
+    }
+}
+
+@media (max-width: 768px) {
+    /* Faster animations for smaller devices */
+    .service-box {
+        transform: translateY(50px) scale(0.9);
+    }
+    
+    .service-box.show {
+        animation: bounceInUp 0.6s ease-out forwards;
+    }
+    
+    @keyframes bounceInUp {
+        0% {
+            opacity: 0;
+            transform: translateY(50px) scale(0.9);
+        }
+        60% {
+            opacity: 1;
+            transform: translateY(-10px) scale(1.02);
+        }
+        100% {
+            opacity: 1;
+            transform: translateY(0) scale(1);
+        }
+    }
+}
+
+@media (max-width: 480px) {
+    .home-img img {
+        width: 250px;
+        height: 250px;
+    }
+    
+    .about-img img {
+        width: 250px;
+        height: 250px;
+    }
+    
+    /* Optimize animations for very small screens */
+    .project-card:hover {
+        transform: translateY(-10px) scale(1.02);
+    }
+}
+
+/* ==================== SCROLL TRIGGERED ANIMATIONS ==================== */
+
+/* Add class when element is in viewport */
+.animate-on-scroll {
+    opacity: 0;
+    transform: translateY(50px);
+    transition: all 0.8s ease-out;
+}
+
+.animate-on-scroll.animated {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Heading Animation */
+.heading {
+    text-align: center;
+    font-size: 4rem;
+    margin-bottom: 5rem;
+    opacity: 0;
+    transform: scale(0.8);
+    animation: zoomIn 0.8s ease-out forwards;
+}
+
+@keyframes zoomIn {
+    from {
+        opacity: 0;
+        transform: scale(0.8);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}

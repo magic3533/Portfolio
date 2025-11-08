@@ -1,0 +1,719 @@
+* {
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+    text-decoration: none;
+    scroll-behavior: smooth;
+    font-family: "Poppins";
+}
+
+:root {
+    --bg-color: #000000;
+    --second-bg-color: #000000;
+    --text-color: #ffffff;
+    --main-color: #ff014f;
+}
+
+html {
+    font-size: 60%;
+    overflow-x: hidden;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+}
+
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 4rem 15%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(0, 0, 0, 0.3);
+    backdrop-filter: blur(10px);
+    z-index: 1000;
+}
+
+#menu-icon {
+    font-size: 3.5rem;
+    color: var(--main-color);
+    display: none;
+}
+
+.logo {
+    margin-left: -13rem;
+    font-size: 3rem;
+    font-weight: 800;
+    color: var(--text-color);
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.logo:hover {
+    transform: scale(1.1);
+}
+
+span {
+    background: linear-gradient(270deg,
+            #DF8908 10%,
+            #ff1d1F 100%);
+    background-clip: text;
+    color: transparent;
+}
+
+.navbar a {
+    font-size: 1.8rem;
+    color: var(--text-color);
+    margin-left: 4rem;
+    font-weight: 500;
+    text-transform: uppercase;
+    transition: 0.3s ease-in-out;
+    border-bottom: 3px solid transparent;
+}
+
+.navbar a:hover {
+    color: var(--main-color);
+    border-bottom: 3px solid var(--main-color);
+}
+
+.gradient-btn {
+    display: inline-block;
+    padding: 1.2rem 3.5rem;
+    margin-right: -13rem;
+    font-size: 1.8rem;
+    background: linear-gradient(270deg,
+            #DF8908 10%,
+            #ff1d1F 100%);
+    letter-spacing: 1px;
+    color: white;
+    border: none;
+    text-wrap: nowrap;
+    border-radius: 3rem;
+    transition: 0.3s ease-in-out;
+    cursor: pointer;
+}
+
+.gradient-btn:hover {
+    box-shadow: 0 0 20px var(--main-color);
+    transform: scale(1.05);
+}
+
+section {
+    min-height: 100vh;
+    padding: 10rem 15%;
+}
+
+.home {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15rem;
+}
+
+.home-content {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    text-align: left;
+    margin-bottom: -110px;
+}
+
+.home-content h1 {
+    font-size: 5rem;
+    font-weight: 700;
+    margin-right: 100px;
+    line-height: 1;
+}
+
+
+.home-content h3 {
+    font-size: 4rem;
+    margin: 1rem 0;
+}
+
+.home-content p {
+    font-size: 1.8rem;
+    font-weight: 400;
+    line-height: 1.8;
+}
+
+.home-img img {
+    width: 400px;
+    /* make sure width and height are equal */
+    height: 400px;
+    /* same value for both */
+    object-fit: cover;
+    /* ensures image fills the circle without stretching */
+    border-radius: 50%;
+    margin-right: -80px;
+    margin-top: 50px;
+    animation: float 3s ease-in-out infinite;
+    box-shadow: 0 0 25px var(--main-color);
+    transition: 0.5s ease-in-out;
+}
+
+.home-img img:hover {
+    box-shadow: 0 0 25px var(--main-color) 0 0 50px var(--main-color) 0 0 100px var(--main-color);
+}
+
+@keyframes float {
+
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-20px);
+    }
+}
+
+/* Social Icons */
+.social-icons a {
+    margin-top: 5px;
+    display: inline-flex;
+    gap: 2rem;
+    font-size: 3rem;
+    padding: 1rem;
+    background: transparent;
+    border: 2px solid var(--main-color);
+    border-radius: 50%;
+    color: var(--main-color);
+    transition: 0.3s ease-in-out;
+    margin-right: 65px;
+}
+
+.social-icons a:hover {
+    background: var(--main-color);
+    color: var(--text-color);
+    box-shadow: 0 0 15px var(--main-color);
+    transform: scale(1.2)translateY(-5px);
+    box-shadow: 0 0 25px var(--main-color);
+}
+
+.btn-group {
+    margin-top: 25px;
+    display: flex;
+    gap: 2rem;
+    margin-right: 150px;
+    /* Buttons will naturally align left if the parent container is left-aligned */
+}
+
+.btn {
+    display: inline-block;
+    padding: 1rem 3rem;
+    background-color: var(--main-color);
+    box-shadow: 0 0 25px var(--main-color);
+    border-radius: 11px;
+    font-size: 1.8rem;
+    color: black;
+    border: 2px solid transparent;
+    font-weight: 600;
+    transition: 0.3s ease-in-out;
+}
+
+.btn:hover {
+    box-shadow: 0 0 25px var(--main-color) 0 0 50px var(--main-color);
+    transform: scale(1.05);
+}
+
+.btn-group a:nth-of-type(2) {
+    background-color: black;
+    color: var(--main-color);
+    border: 2px solid var(--main-color);
+    box-shadow: 0 0 25px var(--main-color);
+}
+
+.btn-group a:nth-of-type(2):hover {
+    background-color: var(--main-color);
+    color: black;
+}
+
+/*social icons ends*/
+/* About Section */
+.about {
+    display: flex;
+    align-items: center;
+    gap: 7rem;
+    justify-content: center;
+    background-color: var(--second-bg-color);
+}
+
+.about-img img {
+    width: 400px;
+    height: 400px;
+    border-radius: 70%;
+    object-fit: cover;
+    box-shadow: 0 0 25px var(--main-color);
+    transition: 0.5s ease-in-out;
+    margin-left: -10px;
+}
+
+.about-img img:hover {
+    box-shadow: 0 0 25px var(--main-color) 0 0 50px var(--main-color) 0 0 100px var(--main-color);
+}
+
+.about-content h2 {
+    font-size: 5rem;
+    margin-bottom: 2rem;
+}
+
+.about-content p {
+    font-size: 1.8rem;
+    line-height: 1.8;
+    margin-bottom: 2rem;
+}
+
+/* Animation for about section */
+.about-img img,
+.about-content h2,
+.about-content p {
+    opacity: 0;
+    transform: translateY(50px);
+    transition: all 0.6s ease-out;
+}
+
+.about-img img.visible,
+.about-content h2.visible,
+.about-content p.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.about-content h2.visible {
+    transition-delay: 0.2s;
+}
+
+.about-content p.visible {
+    transition-delay: 0.4s;
+}
+
+/*about section ends*/
+.heading {
+    text-align: center;
+    font-size: 4rem;
+    margin-bottom: 5rem;
+}
+
+.services {
+    background-color: var(--bg-color);
+    color: black;
+}
+
+.services h2 {
+    color: var(--text-color);
+}
+
+.services-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    align-items: center;
+    gap: 5rem;
+}
+
+/* Start hidden */
+.service-box {
+    background-color: var(--main-color);
+    padding: 3rem;
+    border-radius: 2rem;
+    text-align: center;
+    box-shadow: 0 0 25px var(--main-color);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 600px;
+    cursor: pointer;
+    border: 5px solid transparent;
+    opacity: 0;
+    transform: translateX(-150px);
+    transition: all 0.5s ease-out;
+}
+
+/* When visible */
+.service-box.show {
+    opacity: 1;
+    transform: translateX(0);
+    animation: bounce-in-left 1s both;
+}
+
+/* Hover */
+.service-box:hover {
+    transform: scale(1.05);
+    border: 5px solid var(--main-color);
+    color: var(--main-color);
+    background: var(--second-bg-color);
+}
+
+
+.service-info {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    padding: 5rem;
+}
+
+.service-info h4 {
+    font-size: 3rem;
+    margin: 2rem 0;
+    font-weight: 1.4rem;
+}
+
+.service-info p {
+    font-size: 1.4rem;
+    line-height: 1.8;
+    font-weight: 600;
+}
+
+.service-info i {
+    font-size: 8rem;
+
+}
+
+/* ==================== PROJECTS SECTION START ==================== */
+
+/* Projects Section Container */
+.projects {
+    background-color: var(--second-bg-color);
+    padding: 5rem 2rem;
+}
+
+/* Projects Box - Flex container for all cards */
+.projects-box {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: stretch;
+    gap: 1.5rem;
+    max-width: 100%;
+    margin: 0 auto;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    padding: 1rem;
+}
+
+/* Individual Project Card */
+.project-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    text-align: center;
+    background-color: var(--bg-color);
+    border: 2px solid var(--main-color);
+    border-radius: 2rem;
+    gap: 1.2rem;
+    padding: 2rem 1.5rem;
+    overflow: hidden;
+    cursor: pointer;
+    box-shadow: 0 0 15px var(--main-color);
+    transition: 0.3s ease;
+    flex: 0 0 auto;
+    width: 280px;
+}
+
+/* Project Card Hover Effect */
+.project-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 0 25px var(--main-color), 0 0 50px var(--main-color);
+}
+
+/* Project Card Image */
+.project-card img {
+    width: 100%;
+    max-width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 1rem;
+    box-shadow: 0 0 15px var(--main-color);
+}
+
+/* Project Card Title */
+.project-card h3 {
+    font-size: 1.8rem;
+    margin: 0.5rem 0;
+}
+
+/* Project Card Description */
+.project-card p {
+    font-size: 1.2rem;
+    margin: 0;
+    line-height: 1.5;
+    flex-grow: 1;
+}
+
+/* Project Card Button/Link */
+.project-card button,
+.project-card a {
+    margin-top: auto;
+}
+
+/* ==================== RESPONSIVE DESIGN START ==================== */
+
+/* Large Tablets and Small Desktops - 3 cards per row */
+@media (max-width: 1400px) {
+    .projects-box {
+        flex-wrap: wrap;
+    }
+    
+    .project-card {
+        width: calc(33.333% - 1rem);
+        min-width: 280px;
+    }
+}
+
+/* Tablets - 2 cards per row */
+@media (max-width: 1024px) {
+    .project-card {
+        width: calc(50% - 1rem);
+    }
+}
+
+/* Mobile Devices - 1 card per row (stacked) */
+@media (max-width: 767px) {
+    .projects-box {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .project-card {
+        width: 100%;
+        max-width: 400px;
+    }
+}
+
+/* ==================== RESPONSIVE DESIGN END ==================== */
+
+/* ==================== PROJECTS SECTION END ==================== */
+.contact {
+    background-color: var(--bg-color);
+}
+.contact h2 {
+    color: var(--text-color);
+    margin-bottom: 3rem;
+}
+.contact form{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 3rem;
+    margin: 5rem 0;
+    text-align: center;
+}
+.contact form .input-box input,
+.contact form textarea {
+    width: 100%;
+    padding: 2.5rem;
+    font-size: 1.8rem;
+    border: 2px solid var(--main-color);
+    border-radius: 2rem;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    resize: none;
+    margin: 1.5rem 0;
+}
+/* ==================== FOOTER SECTION START ==================== */
+
+/* Footer Container */
+footer {
+    background: linear-gradient(135deg, var(--bg-color) 0%, var(--second-bg-color) 100%);
+    padding: 5rem 2rem 2rem;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Footer decorative background effect */
+footer::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: radial-gradient(circle at 20% 50%, rgba(255, 20, 147, 0.1) 0%, transparent 50%),
+                radial-gradient(circle at 80% 80%, rgba(255, 20, 147, 0.1) 0%, transparent 50%);
+    pointer-events: none;
+}
+
+/* Footer Content Container */
+.footer-content {
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: center;
+    position: relative;
+    z-index: 1;
+}
+
+/* Footer Heading */
+.footer-content h3 {
+    font-size: 3rem;
+    font-weight: 700;
+    color: var(--text-color);
+    margin-bottom: 1.5rem;
+    background: linear-gradient(90deg, var(--main-color), #ff6b9d);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+/* Footer Description */
+.footer-content p {
+    font-size: 1.4rem;
+    line-height: 1.8;
+    color: var(--text-color);
+    opacity: 0.8;
+    margin-bottom: 3rem;
+    max-width: 700px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Social Media Icons Container */
+.socials {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+    list-style: none;
+    margin-bottom: 4rem;
+    flex-wrap: wrap;
+}
+
+/* Individual Social Icon */
+.socials li a {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 5rem;
+    height: 5rem;
+    background: transparent;
+    border: 2px solid var(--main-color);
+    border-radius: 50%;
+    font-size: 2rem;
+    color: var(--main-color);
+    transition: 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Social Icon Hover Background Effect */
+.socials li a::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 0;
+    height: 100%;
+    background: var(--main-color);
+    transition: 0.3s ease;
+    z-index: -1;
+}
+
+/* Social Icon Hover State */
+.socials li a:hover::before {
+    width: 100%;
+}
+
+.socials li a:hover {
+    color: var(--bg-color);
+    transform: scale(1.1) rotate(360deg);
+    box-shadow: 0 0 20px var(--main-color);
+}
+
+/* Footer Bottom Section */
+.footer-bottom {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding-top: 3rem;
+    border-top: 2px solid rgba(255, 20, 147, 0.2);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 2rem;
+    position: relative;
+    z-index: 1;
+}
+
+/* Copyright Text */
+.footer-bottom p {
+    font-size: 1.4rem;
+    color: var(--text-color);
+    opacity: 0.7;
+}
+
+.footer-bottom p a {
+    color: var(--main-color);
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+.footer-bottom p a:hover {
+    color: #ff6b9d;
+    text-shadow: 0 0 10px var(--main-color);
+}
+
+/* Footer Menu */
+.footer-menu ul {
+    display: flex;
+    gap: 3rem;
+    list-style: none;
+    flex-wrap: wrap;
+}
+
+/* Footer Menu Links */
+.footer-menu ul li a {
+    font-size: 1.5rem;
+    color: var(--text-color);
+    font-weight: 500;
+    transition: 0.3s ease;
+    position: relative;
+}
+
+/* Footer Menu Link Underline Effect */
+.footer-menu ul li a::after {
+    content: '';
+    position: absolute;
+    bottom: -5px;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background: var(--main-color);
+    transition: 0.3s ease;
+}
+
+.footer-menu ul li a:hover::after {
+    width: 100%;
+}
+
+.footer-menu ul li a:hover {
+    color: var(--main-color);
+}
+
+/* ==================== RESPONSIVE DESIGN START ==================== */
+
+/* Tablets and smaller devices */
+@media (max-width: 768px) {
+    footer {
+        padding: 4rem 1.5rem 2rem;
+    }
+    
+    .footer-content h3 {
+        font-family: 'Courier New', Courier, monospace;
+    }
+
+    .footer-menu ul {
+        gap: 1.5rem;
+    }
+    
+    .footer-menu ul li a {
+        font-size: 1.2rem;
+    }
+}
