@@ -291,6 +291,32 @@ section {
     transition-delay: 0.4s;
 }
 
+/* Skills Container */
+.skills-container {
+    width: 100%;
+    padding-left: 60px;
+    margin-top: 2rem;
+}
+
+.skill-item {
+    position: relative;
+    margin-bottom: 2.5rem;
+    padding-left: 60px;
+}
+
+.skill-info {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 0.8rem;
+    font-size: 1.6rem;
+    font-weight: 500;
+}
+
+.skill-percent {
+    color: var(--main-color);
+    font-weight: 700;
+}
+
 /*about section ends*/
 .heading {
     text-align: center;

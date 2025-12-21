@@ -14,6 +14,7 @@
     <link rel="stylesheet" href="css/style2.css">
     <link rel="stylesheet" href="css/mobile ani.css">
     <link rel="stylesheet" href="css/3d-effects.css">
+    <link rel="stylesheet" href="css/cartoon-enhancements.css">
 </head>
 
 <body>
@@ -32,6 +33,36 @@
 
     <!-- Cursor Trail Effect -->
     <div class="cursor-glow" id="cursor-glow"></div>
+
+    <!-- Floating Emoji Decorations -->
+    <div class="emoji-decoration emoji-1">✨</div>
+    <div class="emoji-decoration emoji-2">🚀</div>
+    <div class="emoji-decoration emoji-3">💡</div>
+    <div class="emoji-decoration emoji-4">🎨</div>
+
+    <!-- Sparkle Container -->
+    <div class="sparkle-container" id="sparkle-container"></div>
+
+    <!-- 3D Mascot Character -->
+    <div class="mascot-container" id="mascot">
+        <div class="mascot-speech">Hi! Need help? 👋</div>
+        <div class="mascot">
+            <div class="mascot-head">
+                <div class="mascot-eye left">
+                    <div class="mascot-pupil"></div>
+                </div>
+                <div class="mascot-eye right">
+                    <div class="mascot-pupil"></div>
+                </div>
+                <div class="mascot-cheek left"></div>
+                <div class="mascot-cheek right"></div>
+                <div class="mascot-mouth"></div>
+            </div>
+            <div class="mascot-body"></div>
+            <div class="mascot-arm left"></div>
+            <div class="mascot-arm right"></div>
+        </div>
+    </div>
 
     <!---Header-->
     <header class="header">
@@ -52,6 +83,15 @@
     </header>
 
     <section class="home" id="home">
+        <!-- Floating 3D Tech Icons -->
+        <div class="floating-tech-icons">
+            <div class="tech-icon-3d"><i class="bx bxl-javascript"></i></div>
+            <div class="tech-icon-3d"><i class="bx bxl-react"></i></div>
+            <div class="tech-icon-3d"><i class="bx bxl-nodejs"></i></div>
+            <div class="tech-icon-3d"><i class="bx bxl-git"></i></div>
+            <div class="tech-icon-3d"><i class="bx bxl-sass"></i></div>
+        </div>
+
         <!-- Animated Wave SVG -->
         <div class="wave-container">
             <svg class="wave" viewBox="0 0 1440 320" preserveAspectRatio="none">
@@ -65,18 +105,18 @@
         </div>
 
         <div class="home-content">
-            <h1 class="glitch-text" data-text="Hi, It's Saifullah">Hi, It's <span>Saifullah</span></h1>
-            <h3 class="typewriter">I'm a <span>UI/UX Designer | WordPress Expert</span></h3>
+            <h1 class="glitch-text" data-text="Hi, It's Saifullah">Hi, It's <span class="gradient-text-animated">Saifullah</span></h1>
+            <h3 class="typewriter">I'm a <span class="gradient-text-animated">UI/UX Designer | WordPress Expert</span></h3>
             <p>
                 I'm a passionate developer and designer who loves crafting seamless digital experiences
                 from concept to deployment. With expertise in front-end, back-end, UI/UX, and WordPress,
                 I build responsive, fast, and visually appealing web applications that solve real-world problems.
             </p>
             <div class="social-icons">
-                <a href="https://github.com/YourUsername" target="_blank"><i class="fab fa-github"></i></a>
-                <a href="https://linkedin.com/in/YourProfile" target="_blank"><i class="fab fa-linkedin"></i></a>
-                <a href="https://instagram.com/YourUsername" target="_blank"><i class="fab fa-instagram"></i></a>
-                <a href="https://twitter.com/YourUsername" target="_blank"><i class="fab fa-twitter"></i></a>
+                <a href="https://github.com/YourUsername" target="_blank" class="cartoon-tooltip" data-tooltip="GitHub"><i class="fab fa-github"></i></a>
+                <a href="https://linkedin.com/in/YourProfile" target="_blank" class="cartoon-tooltip" data-tooltip="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                <a href="https://instagram.com/YourUsername" target="_blank" class="cartoon-tooltip" data-tooltip="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="https://twitter.com/YourUsername" target="_blank" class="cartoon-tooltip" data-tooltip="Twitter"><i class="fab fa-twitter"></i></a>
             </div>
 
             <div class="btn-group">
@@ -132,7 +172,7 @@
 
 
         <div class="about-content">
-            <h2>About <span>Me</span></h2>
+            <h2>About <span class="gradient-text-animated">Me</span></h2>
             <p>
                 With over 5 years of experience in web design and development, I specialize in creating
                 visually appealing and user-friendly websites. My expertise includes UI/UX design,
@@ -140,33 +180,36 @@
                 solutions that meet client needs and exceed expectations.
             </p>
 
-            <!-- Animated Skill Bars -->
+            <!-- Animated Skill Bars with 3D Icons -->
             <div class="skills-container">
                 <div class="skill-item">
+                    <div class="skill-icon-3d"><i class="bx bxl-figma"></i></div>
                     <div class="skill-info">
                         <span>UI/UX Design</span>
                         <span class="skill-percent">95%</span>
                     </div>
                     <div class="skill-bar">
-                        <div class="skill-progress" data-progress="95"></div>
+                        <div class="skill-progress" data-progress="95" style="width: 95%;"></div>
                     </div>
                 </div>
                 <div class="skill-item">
+                    <div class="skill-icon-3d"><i class="bx bxl-wordpress"></i></div>
                     <div class="skill-info">
                         <span>WordPress</span>
                         <span class="skill-percent">90%</span>
                     </div>
                     <div class="skill-bar">
-                        <div class="skill-progress" data-progress="90"></div>
+                        <div class="skill-progress" data-progress="90" style="width: 90%;"></div>
                     </div>
                 </div>
                 <div class="skill-item">
+                    <div class="skill-icon-3d"><i class="bx bxl-html5"></i></div>
                     <div class="skill-info">
                         <span>Front-End Dev</span>
                         <span class="skill-percent">85%</span>
                     </div>
                     <div class="skill-bar">
-                        <div class="skill-progress" data-progress="85"></div>
+                        <div class="skill-progress" data-progress="85" style="width: 85%;"></div>
                     </div>
                 </div>
             </div>
@@ -176,7 +219,7 @@
     </section>
 
     <section class="services" id="services">
-        <h2 class="heading">Services</h2>
+        <h2 class="heading">My <span class="gradient-text-animated">Services</span></h2>
         <div class="services-container">
             <!-- 3D Flip Card 1 -->
             <div class="service-box flip-card">
@@ -246,7 +289,7 @@
     <!-- ==================== PROJECTS SECTION START ==================== -->
     <section class="projects" id="projects">
         <!-- Projects Heading -->
-        <h2 class="heading">Projects</h2>
+        <h2 class="heading">My <span class="gradient-text-animated">Projects</span></h2>
 
         <!-- Projects Container - Holds all project cards -->
         <div class="projects-box">
@@ -317,7 +360,7 @@
 
    <!--- Footer Section -->
    <section id="contact" class="contact">
-    <h2 class="heading">Contact <span>Me</span></h2>
+    <h2 class="heading">Contact <span class="gradient-text-animated">Me</span></h2>
 
     <!-- Animated Contact Icons -->
     <div class="contact-methods">
@@ -395,7 +438,7 @@
     </footer>
     <script src="js/script.js"></script>
     <script src="js/scroll.js"></script>
-    <script src="js/3d-effects.js"></script>
+    <script src="js/cartoon-effects.js"></script>
 </body>
 
 </html>
