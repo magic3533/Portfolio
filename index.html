@@ -13,9 +13,26 @@
     <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
     <link rel="stylesheet" href="css/style2.css">
     <link rel="stylesheet" href="css/mobile ani.css">
+    <link rel="stylesheet" href="css/3d-effects.css">
 </head>
 
 <body>
+    <!-- Animated Background Elements -->
+    <div class="animated-bg">
+        <div class="floating-shapes">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+            <div class="shape shape-3"></div>
+            <div class="shape shape-4"></div>
+            <div class="shape shape-5"></div>
+            <div class="shape shape-6"></div>
+        </div>
+        <div class="particles" id="particles"></div>
+    </div>
+
+    <!-- Cursor Trail Effect -->
+    <div class="cursor-glow" id="cursor-glow"></div>
+
     <!---Header-->
     <header class="header">
         <a href="#home" class="logo">
@@ -33,12 +50,25 @@
 
         <button href="#contact" class="gradient-btn">Contact Me</button>
     </header>
+
     <section class="home" id="home">
+        <!-- Animated Wave SVG -->
+        <div class="wave-container">
+            <svg class="wave" viewBox="0 0 1440 320" preserveAspectRatio="none">
+                <path fill="rgba(255,1,79,0.1)" fill-opacity="1">
+                    <animate attributeName="d" dur="10s" repeatCount="indefinite"
+                        values="M0,160L48,144C96,128,192,96,288,106.7C384,117,480,171,576,181.3C672,192,768,160,864,154.7C960,149,1056,171,1152,165.3C1248,160,1344,128,1392,112L1440,96L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z;
+                               M0,192L48,181.3C96,171,192,149,288,154.7C384,160,480,192,576,186.7C672,181,768,139,864,128C960,117,1056,139,1152,160C1248,181,1344,203,1392,213.3L1440,224L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z;
+                               M0,160L48,144C96,128,192,96,288,106.7C384,117,480,171,576,181.3C672,192,768,160,864,154.7C960,149,1056,171,1152,165.3C1248,160,1344,128,1392,112L1440,96L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z" />
+                </path>
+            </svg>
+        </div>
+
         <div class="home-content">
-            <h1>Hi, It's <span>Saifullah</span></h1>
-            <h3>I'm a <span>UI/UX Designer | WordPress Expert</span></h3>
+            <h1 class="glitch-text" data-text="Hi, It's Saifullah">Hi, It's <span>Saifullah</span></h1>
+            <h3 class="typewriter">I'm a <span>UI/UX Designer | WordPress Expert</span></h3>
             <p>
-                I’m a passionate developer and designer who loves crafting seamless digital experiences
+                I'm a passionate developer and designer who loves crafting seamless digital experiences
                 from concept to deployment. With expertise in front-end, back-end, UI/UX, and WordPress,
                 I build responsive, fast, and visually appealing web applications that solve real-world problems.
             </p>
@@ -50,21 +80,54 @@
             </div>
 
             <div class="btn-group">
-                <a href="#" class="btn">Hire Me</a>
-                <a href="#" class="btn">Download CV</a>
+                <a href="#" class="btn btn-3d">Hire Me</a>
+                <a href="#" class="btn btn-3d">Download CV</a>
             </div>
 
         </div>
 
 
         <div class="home-img">
-            <img src="img/WhatsApp Image 2025-11-01 at 2.10.16 PM.jpeg" alt="Saifullah Image">
+            <!-- Cartoon Avatar Frame -->
+            <div class="avatar-frame">
+                <div class="avatar-ring"></div>
+                <div class="avatar-ring ring-2"></div>
+                <div class="avatar-ring ring-3"></div>
+                <img src="img/WhatsApp Image 2025-11-01 at 2.10.16 PM.jpeg" alt="Saifullah Image">
+                <!-- Floating Skill Badges -->
+                <div class="floating-badge badge-1">
+                    <i class="bx bxl-figma"></i>
+                </div>
+                <div class="floating-badge badge-2">
+                    <i class="bx bxl-wordpress"></i>
+                </div>
+                <div class="floating-badge badge-3">
+                    <i class="bx bxl-html5"></i>
+                </div>
+                <div class="floating-badge badge-4">
+                    <i class="bx bxl-css3"></i>
+                </div>
+            </div>
         </div>
     </section>
+
     <section class="about" id="about">
+        <!-- Animated Blob Background -->
+        <div class="blob-bg">
+            <svg viewBox="0 0 200 200" class="blob blob-1">
+                <path fill="rgba(255,1,79,0.3)">
+                    <animate attributeName="d" dur="8s" repeatCount="indefinite"
+                        values="M44.9,-76.3C59.6,-69.9,73.6,-60.1,82.1,-46.5C90.7,-32.9,93.8,-15.5,93.2,1.6C92.6,18.6,88.4,37.3,78.9,51.9C69.4,66.6,54.7,77.3,38.5,83.4C22.3,89.5,4.7,91,-12.9,88.9C-30.5,86.7,-48.1,80.9,-61.9,69.9C-75.7,58.9,-85.7,42.7,-90.5,24.9C-95.3,7.1,-94.8,-12.2,-88.2,-28.6C-81.6,-45,-68.8,-58.4,-53.6,-64.4C-38.4,-70.4,-20.9,-69,-4.4,-62.4C12.1,-55.9,30.2,-82.7,44.9,-76.3Z" transform="translate(100 100)";
+                               M39.9,-67.5C52.1,-62.2,62.6,-52.2,71.1,-40.1C79.7,-28,86.3,-14,87.3,0.6C88.2,15.2,83.5,30.3,74.8,42.7C66.1,55,53.4,64.5,39.4,71.3C25.4,78.1,10.1,82.2,-5.3,82.1C-20.7,82,-36.1,77.6,-48.8,69.2C-61.4,60.8,-71.3,48.4,-77.5,34.2C-83.7,20,-86.2,4.1,-83.5,-10.5C-80.9,-25.1,-73,-38.3,-62.3,-48.8C-51.5,-59.3,-37.9,-67,-24.8,-71.5C-11.7,-76,1.1,-77.4,14.5,-75.9C28,-74.4,41.6,-70,39.9,-67.5Z" transform="translate(100 100)";
+                               M44.9,-76.3C59.6,-69.9,73.6,-60.1,82.1,-46.5C90.7,-32.9,93.8,-15.5,93.2,1.6C92.6,18.6,88.4,37.3,78.9,51.9C69.4,66.6,54.7,77.3,38.5,83.4C22.3,89.5,4.7,91,-12.9,88.9C-30.5,86.7,-48.1,80.9,-61.9,69.9C-75.7,58.9,-85.7,42.7,-90.5,24.9C-95.3,7.1,-94.8,-12.2,-88.2,-28.6C-81.6,-45,-68.8,-58.4,-53.6,-64.4C-38.4,-70.4,-20.9,-69,-4.4,-62.4C12.1,-55.9,30.2,-82.7,44.9,-76.3Z" transform="translate(100 100)" />
+                </path>
+            </svg>
+        </div>
 
         <div class="about-img">
-            <img src="img/WhatsApp Image 2025-11-02 at 2.18.25 PM.jpeg" alt="About Me">
+            <div class="img-3d-wrapper">
+                <img src="img/WhatsApp Image 2025-11-02 at 2.18.25 PM.jpeg" alt="About Me">
+            </div>
         </div>
 
 
@@ -76,45 +139,110 @@
                 front-end development, and WordPress customization. I am dedicated to delivering high-quality
                 solutions that meet client needs and exceed expectations.
             </p>
-            <a href="#" class="btn">Download CV</a>
+
+            <!-- Animated Skill Bars -->
+            <div class="skills-container">
+                <div class="skill-item">
+                    <div class="skill-info">
+                        <span>UI/UX Design</span>
+                        <span class="skill-percent">95%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-progress="95"></div>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-info">
+                        <span>WordPress</span>
+                        <span class="skill-percent">90%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-progress="90"></div>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-info">
+                        <span>Front-End Dev</span>
+                        <span class="skill-percent">85%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-progress="85"></div>
+                    </div>
+                </div>
+            </div>
+
+            <a href="#" class="btn btn-3d">Download CV</a>
         </div>
     </section>
+
     <section class="services" id="services">
         <h2 class="heading">Services</h2>
         <div class="services-container">
-            <div class="service-box">
-                <div class="service-info">
-                    <i class="bx bxl-figma"></i>
-                    <h4>UI/UX Design</h4>
-                    <p>
-                        Designing modern, user-friendly interfaces in Figma.
-                        I focus on clean layouts and smooth user experiences for both web and mobile platforms.
+            <!-- 3D Flip Card 1 -->
+            <div class="service-box flip-card">
+                <div class="flip-card-inner">
+                    <div class="flip-card-front">
+                        <div class="service-info">
+                            <div class="icon-3d">
+                                <i class="bx bxl-figma"></i>
+                            </div>
+                            <h4>UI/UX Design</h4>
+                        </div>
+                    </div>
+                    <div class="flip-card-back">
+                        <p>
+                            Designing modern, user-friendly interfaces in Figma.
+                            I focus on clean layouts and smooth user experiences for both web and mobile platforms.
+                        </p>
+                        <a href="#contact" class="btn-small">Get Started</a>
+                    </div>
+                </div>
+            </div>
 
-                    </p>
+            <!-- 3D Flip Card 2 -->
+            <div class="service-box flip-card">
+                <div class="flip-card-inner">
+                    <div class="flip-card-front">
+                        <div class="service-info">
+                            <div class="icon-3d">
+                                <i class="bx bxl-wordpress"></i>
+                            </div>
+                            <h4>Wordpress</h4>
+                        </div>
+                    </div>
+                    <div class="flip-card-back">
+                        <p>
+                            Building and customizing WordPress websites that are fast, responsive, and easy to manage.
+                            I focus on creating modern designs with smooth functionality.
+                        </p>
+                        <a href="#contact" class="btn-small">Get Started</a>
+                    </div>
                 </div>
             </div>
-            <div class="service-box">
-                <div class="service-info">
-                    <i class="bx bxl-wordpress"></i>
-                    <h4>Wordpress</h4>
-                    <p>
-                        Building and customizing WordPress websites that are fast, responsive, and easy to manage.
-                        I focus on creating modern designs with smooth functionality that reflect your brand and goals.
 
-                    </p>
+            <!-- 3D Flip Card 3 -->
+            <div class="service-box flip-card">
+                <div class="flip-card-inner">
+                    <div class="flip-card-front">
+                        <div class="service-info">
+                            <div class="icon-3d">
+                                <i class="bx bxl-html5"></i>
+                            </div>
+                            <h4>Front-End Development</h4>
+                        </div>
+                    </div>
+                    <div class="flip-card-back">
+                        <p>
+                            Crafting responsive, visually appealing websites using HTML, CSS, and JavaScript.
+                            I ensure seamless user experiences across devices.
+                        </p>
+                        <a href="#contact" class="btn-small">Get Started</a>
+                    </div>
                 </div>
             </div>
-            <div class="service-box">
-                <div class="service-info">
-                    <i class="bx bxl-html5"></i>
-                    <h4>Front-End Development</h4>
-                    <p>
-                        Crafting responsive, visually appealing websites using HTML, CSS, and JavaScript.
-                        I ensure seamless user experiences across devices with clean code and modern design principles.
-                    </p>
-                </div>
-            </div>
+        </div>
     </section>
+
     <!-- ==================== PROJECTS SECTION START ==================== -->
     <section class="projects" id="projects">
         <!-- Projects Heading -->
@@ -124,7 +252,8 @@
         <div class="projects-box">
 
             <!-- Project Card 1 - GYM Trainer -->
-            <div class="project-card">
+            <div class="project-card tilt-card">
+                <div class="card-shine"></div>
                 <img src="img/image.png" alt="GYM Trainer Project">
                 <h3>GYM Trainer</h3>
                 <p>A responsive website for a gym trainer, showcasing services, testimonials, and contact information.
@@ -133,7 +262,8 @@
             </div>
 
             <!-- Project Card 2 - Ligno Art -->
-            <div class="project-card">
+            <div class="project-card tilt-card">
+                <div class="card-shine"></div>
                 <img src="img/Screenshot 2025-11-02 155758.png" alt="Ligno Art Project">
                 <h3>Ligno Art</h3>
                 <p>A responsive website for a Crafting, showcasing services, testimonials, and contact information.</p>
@@ -141,7 +271,8 @@
             </div>
 
             <!-- Project Card 3 - Figma UI Kit -->
-            <div class="project-card">
+            <div class="project-card tilt-card">
+                <div class="card-shine"></div>
                 <img src="img/Screenshot 2025-11-02 160230.png" alt="Figma UI Kit Project">
                 <h3>Figma UI Kit</h3>
                 <p>A Figma UI kit, showcasing Account, Data, and Prototyping.</p>
@@ -149,7 +280,8 @@
             </div>
 
             <!-- Project Card 4 - Figma UI/UX Design -->
-            <div class="project-card">
+            <div class="project-card tilt-card">
+                <div class="card-shine"></div>
                 <img src="img/freepik__homepage-featuring-a-captivating-hero-image-concis__98710.png"
                     alt="Figma UI/UX Design Project">
                 <h3>Figma UI Kit</h3>
@@ -158,7 +290,8 @@
             </div>
 
             <!-- Project Card 5 - Dtirizch -->
-            <div class="project-card">
+            <div class="project-card tilt-card">
+                <div class="card-shine"></div>
                 <img src="img/freepik__homepage-showcasing-sleek-product-design-vibrant-c__98709.png"
                     alt="Dtirizch Project">
                 <h3>Dtirizch</h3>
@@ -167,7 +300,8 @@
             </div>
 
             <!-- Project Card 6 - Wobily -->
-            <div class="project-card">
+            <div class="project-card tilt-card">
+                <div class="card-shine"></div>
                 <img src="img/freepik__homepage-highlighting-brand-story-engaging-visuals__98708.png"
                     alt="Wobily Project">
                 <h3>Wobily</h3>
@@ -180,10 +314,33 @@
 
     </section>
     <!-- ==================== PROJECTS SECTION END ==================== -->
+
    <!--- Footer Section -->
    <section id="contact" class="contact">
     <h2 class="heading">Contact <span>Me</span></h2>
-     
+
+    <!-- Animated Contact Icons -->
+    <div class="contact-methods">
+        <div class="contact-item">
+            <div class="contact-icon-3d">
+                <i class="fas fa-envelope"></i>
+            </div>
+            <span>Email Me</span>
+        </div>
+        <div class="contact-item">
+            <div class="contact-icon-3d">
+                <i class="fas fa-phone"></i>
+            </div>
+            <span>Call Me</span>
+        </div>
+        <div class="contact-item">
+            <div class="contact-icon-3d">
+                <i class="fas fa-map-marker-alt"></i>
+            </div>
+            <span>Location</span>
+        </div>
+    </div>
+
     <form action="#">
         <div class="input-group">
             <div class="input-box">
@@ -200,9 +357,9 @@
             </div>
         </div>
         <div class="input-group-2">
-         <textarea name="" id="" 
+         <textarea name="" id=""
          placeholder="Your Message"></textarea>
-          <input type="submit" value="Send Message" class="btn">
+          <input type="submit" value="Send Message" class="btn btn-3d">
 
         </div>
     </form>
@@ -220,7 +377,7 @@
                 <li><a href="#"><i class="fab fa-twitter"></i></a></li>
                 <li><a href="#"><i class="fab fa-instagram"></i></a></li>
                 <li><a href="#"><i class="fab fa-linkedin-in"></i></a></li>
-                <li><a href="#"><i class="fab fa-github"></i></a></li>  
+                <li><a href="#"><i class="fab fa-github"></i></a></li>
             </ul>
         </div>
         <div class="footer-bottom">
@@ -238,6 +395,7 @@
     </footer>
     <script src="js/script.js"></script>
     <script src="js/scroll.js"></script>
+    <script src="js/3d-effects.js"></script>
 </body>
 
 </html>
